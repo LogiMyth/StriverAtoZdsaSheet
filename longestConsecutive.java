@@ -22,4 +22,5 @@ class longestConsecutive {
         }
         return longest;
     }
+    
 }
